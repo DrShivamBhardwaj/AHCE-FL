@@ -1,5 +1,5 @@
 {
-  "STATUS.json": "d0511460712d446839e5bfd09ade8238ef56ca9d07a4788d3f936e0b1e0cccd0",
+  "STATUS.json": "537c0e84ec67645c75e01512ee7f82107f59ae3d3bc5bafd5b6fbab2c3a502ae",
   "complete_runs/cifar10_compression_tau_0.001_cifar10_ahce-fl_seed11_tau0.001.csv": "0da59d5b4778e47be3f9ea8a182875b9b9d8ec40627e0fc73e117125675eac43",
   "complete_runs/cifar10_compression_tau_0.001_cifar10_ahce-fl_seed11_tau0.001.json": "bfd67967604e0d6137259aa101844b1fbc45abb47b8e6fb19173facd7f677ba8",
   "complete_runs/cifar10_compression_tau_0.001_cifar10_ahce-fl_seed23_tau0.001.csv": "fdc4eb99e09e62d6963701a3ebd2f9fa967e7b373c6d1d2b5976a3684163e578",
@@ -79,7 +79,7 @@
   "configs/cifar10_sync_corrected_gap_1.json": "24e15c5ced30ebc706c9bfd912f12773d1111b0fddbff163ed0415f917ce41e2",
   "configs/cifar10_sync_corrected_gap_2.json": "987f09cbb1c9c4bf6c03fe0737d6955ca13c305f06d31580871a09c6deddb425",
   "configs/cifar10_sync_corrected_gap_3.json": "7619e02f35d5a091475930eb2815df51f28eb29c0d7fa9703948e6fb36a0ba2d",
-  "configs/cifar10_sync_corrected_gap_5.json": "536f43f014699a43aedc2adc2cb4adad3ed5ff54c1aca76261dd66579ed8040f",
+  "configs/cifar10_sync_corrected_gap_5.json": "696bfb493a9ad80711e915d007fd8eba10b5eee4275a0758ccc60bee135a66e4",
   "configs/cifar10_synchronization_gap_1.json": "a185ca714105d353a616218a081b549492d94045d796ba914e6ce4d679960511",
   "configs/cifar10_synchronization_gap_2.json": "6db1d67029a2e60441fd7c816f6032811d2873221a03767c13673aa8e6d07f1b",
   "configs/cifar10_synchronization_gap_3.json": "daaf477bde9d82dae6cb3af4b1ae698bcf726bf85e0c5f47acf10fd8068075d5",
