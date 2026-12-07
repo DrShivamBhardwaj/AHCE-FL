@@ -1,5 +1,5 @@
 {
-  "timestamp_utc": "2026-12-07T17:12:27.796336+00:00",
+  "timestamp_utc": "2026-12-07T17:42:37.371412+00:00",
   "completed_sensitivity_runs": 36,
   "files": [
     "cifar10_compression_tau_0.001_cifar10_ahce-fl_seed11_tau0.001.csv",
