@@ -1,5 +1,5 @@
 {
-  "STATUS.json": "fc8cf3019d7c89939a75939701f38f81129fbf05e24dd6fbed161f23fdccb43d",
+  "STATUS.json": "e49e0d689672f74bf54bca477d210003f5334c1378c0eb5e17566b6c75e8dbf3",
   "complete_runs/cifar10_compression_tau_0.001_cifar10_ahce-fl_seed11_tau0.001.csv": "0da59d5b4778e47be3f9ea8a182875b9b9d8ec40627e0fc73e117125675eac43",
   "complete_runs/cifar10_compression_tau_0.001_cifar10_ahce-fl_seed11_tau0.001.json": "bfd67967604e0d6137259aa101844b1fbc45abb47b8e6fb19173facd7f677ba8",
   "complete_runs/cifar10_compression_tau_0.001_cifar10_ahce-fl_seed23_tau0.001.csv": "fdc4eb99e09e62d6963701a3ebd2f9fa967e7b373c6d1d2b5976a3684163e578",
